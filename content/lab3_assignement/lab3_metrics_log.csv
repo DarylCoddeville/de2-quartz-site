@@ -1,0 +1,23 @@
+metric,value,unit,description
+graph_vertices,1554,count,Unique teams
+graph_edges,12392,count,Team pairs
+graph_density,0.010269,ratio,Density
+pagerank_damping,0.85,ratio,Damping factor
+pagerank_tolerance,0.0001,threshold,Convergence tolerance
+default_iterations,12,count,Iterations (default)
+default_total_time,18.949,seconds,Total time (default)
+default_mean_time,1.579,seconds,Mean time (default)
+custom_iterations,12,count,Iterations (custom)
+custom_total_time,14.286,seconds,Total time (custom)
+custom_mean_time,1.191,seconds,Mean time (custom)
+speedup_percent,24.61,percent,Speedup
+top_team_1,x6tence Galaxy,0.012644,Rank #1
+top_team_2,x-kom,0.010439,Rank #2
+top_team_3,pro100,0.008472,Rank #3
+top_team_4,mousesports,0.006082,Rank #4
+top_team_5,subtLe,0.005095,Rank #5
+top_team_6,vitrioL,0.004710,Rank #6
+top_team_7,forZe,0.004511,Rank #7
+top_team_8,eUnited,0.004406,Rank #8
+top_team_9,nxl,0.004397,Rank #9
+top_team_10,fnatic,0.003341,Rank #10

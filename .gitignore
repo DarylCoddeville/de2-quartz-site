@@ -1,0 +1,14 @@
+node_modules/
+.DS_Store
+dist/
+package-lock.json
+*.parquet
+*.snappy
+*.jar
+*.zip
+outputs/
+spark-warehouse/
+derby.log
+metastore_db/
+public/
+.quartz-cache/
