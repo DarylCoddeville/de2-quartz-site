@@ -18,5 +18,6 @@ Bienvenue sur mon portfolio **Data Engineering II (ESIEE)**. Ce site rassemble l
   - [Script du pipeline (`_run_pipeline.py`)](/Projet/pipeline)
   - [Preuves et artefacts (plans Spark, data card)](/Projet/proof)
   - [Dataset brut `results.csv` (3,6 Mo)](/Projet/results.csv)
+  - [Déclaration d'utilisation de l'IA générative](/Projet/project_genai)
 
 Utilisez la barre de recherche ou l'explorateur à gauche pour naviguer entre les notebooks.
